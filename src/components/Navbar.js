@@ -1,0 +1,18 @@
+import React from "react";
+import { Link } from "react-router-dom";
+
+function Navbar() {
+  return (
+    <nav className="navbar">
+      <h2>Virtual Career Fair</h2>
+      <div>
+        <Link to="/">Home</Link>
+        <Link to="/fair">Career Fair</Link>
+        <Link to="/login">Login</Link>
+        <Link to="/admin">Admin</Link>
+      </div>
+    </nav>
+  );
+}
+
+export default Navbar;

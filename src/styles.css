@@ -1,0 +1,91 @@
+html {
+  font-size: 100%; /* base = 16px, scales with user settings */
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #333, #444);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 0.125rem 0.375rem rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  color: white;
+  margin: 0 0.75rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  font-size: 1rem;
+}
+
+.navbar a:hover {
+  color: #ff9800;
+}
+
+/* Booth Cards */
+.booth {
+  background: white;
+  padding: 1.25rem;
+  margin: 1rem auto;
+  border-radius: 0.5rem;
+  max-width: 90%;
+  box-shadow: 0 0.25rem 0.625rem rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booth:hover {
+  transform: translateY(-0.2rem);
+  box-shadow: 0 0.375rem 0.875rem rgba(0,0,0,0.15);
+}
+
+/* Headings inside booth */
+.booth h2 {
+  margin-top: 0;
+  color: #444;
+  font-size: 1.25rem;
+  border-bottom: 0.125rem solid #ff9800;
+  padding-bottom: 0.5rem;
+}
+
+/* Buttons */
+button {
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 0.625rem 1.25rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #e68900;
+  transform: scale(1.05);
+}
+
+/* Responsive tweaks */
+@media (min-width: 768px) {
+  .booth {
+    max-width: 60%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .booth {
+    max-width: 40%;
+  }
+}
